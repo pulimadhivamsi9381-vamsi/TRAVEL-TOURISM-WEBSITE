@@ -1,278 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GLOBETREK | Explore The World</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore destinations and plan your next holiday with TravelGo.">
+  <title>TravelGo | Travel & Tourism</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<header class="navbar">
-    <h1>GLOBE<span>TREK.</span></h1>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#continents">Continents</a>
-        <a href="#destinations">Destinations</a>
-        <a href="#experiences">Experiences</a>
-        <a href="#packages">Packages</a>
-        <a href="#contact">Contact</a>
+  <header class="site-header">
+    <a class="brand" href="#home"><span>✈</span> TravelGo</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#destinations">Destinations</a>
+      <a href="#packages">Packages</a><a href="#about">About</a><a href="#contact">Contact</a>
     </nav>
-    <a href="#booking" class="nav-btn">Plan My Trip ↗️</a>
-</header>
+    <a class="header-btn" href="#booking">Book a Trip</a>
+  </header>
 
-<section class="hero" id="home">
-    <div class="hero-content">
-        <p class="tagline">✦ YOUR JOURNEY BEGINS HERE</p>
-        <h2>The World Is<br><span>Waiting For You.</span></h2>
-        <p>Discover extraordinary places, experience new cultures
-        and create memories across the world.</p>
-        <a href="#destinations" class="main-btn">Explore Destinations →</a>
-        <a href="#continents" class="second-btn">Discover More ↓</a>
-    </div>
-    <div class="hero-bottom">
-        <span>✈️ 195+ COUNTRIES</span>
-        <span>🌍 7 CONTINENTS</span>
-        <span>♡ ENDLESS MEMORIES</span>
-    </div>
-</section>
-
-<section class="intro">
-    <p class="tagline">WELCOME TO GLOBETREK</p>
-    <h2>Not Just Travel.<br><span>A World Of Experiences.</span></h2>
-    <p>From hidden islands to iconic cities, explore the beauty
-    of our planet with one unforgettable journey at a time.</p>
-</section>
-
-<section id="continents">
-    <p class="tagline">EXPLORE THE PLANET</p>
-    <h2 class="section-title">Seven Continents. <span>One World.</span></h2>
-
-    <div class="continent-grid">
-        <article class="continent asia">
-            <h3>ASIA</h3><p>Ancient wonders & modern cities</p>
-        </article>
-        <article class="continent europe">
-            <h3>EUROPE</h3><p>History, art & architecture</p>
-        </article>
-        <article class="continent africa">
-            <h3>AFRICA</h3><p>Wildlife & endless landscapes</p>
-        </article>
-        <article class="continent north">
-            <h3>NORTH AMERICA</h3><p>Nature & vibrant cities</p>
-        </article>
-        <article class="continent south">
-            <h3>SOUTH AMERICA</h3><p>Rainforests & adventure</p>
-        </article>
-        <article class="continent oceania">
-            <h3>OCEANIA</h3><p>Islands & ocean escapes</p>
-        </article>
-        <article class="continent antarctica">
-            <h3>ANTARCTICA</h3><p>The last great wilderness</p>
-        </article>
-    </div>
-</section>
-
-<section id="destinations" class="destinations">
-    <p class="tagline">THE WORLD'S FINEST PLACES</p>
-    <h2 class="section-title">Popular <span>Destinations.</span></h2>
-
-    <div class="destination-grid">
-        <article class="destination">
-            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Swiss mountains">
-            <div><p>SWITZERLAND · EUROPE</p><h3>Swiss Alps</h3><span>Discover More ↗️</span></div>
-        </article>
-
-        <article class="destination">
-            <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800" alt="Tokyo">
-            <div><p>JAPAN · ASIA</p><h3>Tokyo</h3><span>Discover More ↗️</span></div>
-        </article>
-
-        <article class="destination">
-            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800" alt="Dubai">
-            <div><p>UAE · ASIA</p><h3>Dubai</h3><span>Discover More ↗️</span></div>
-        </article>
-
-        <article class="destination">
-            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=800" alt="Italy">
-            <div><p>ITALY · EUROPE</p><h3>Amalfi Coast</h3><span>Discover More ↗️</span></div>
-        </article>
-
-        <article class="destination">
-            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=800" alt="Africa">
-            <div><p>AFRICA · KENYA</p><h3>Safari Adventure</h3><span>Discover More ↗️</span></div>
-        </article>
-
-        <article class="destination">
-            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" alt="Tropical beach">
-            <div><p>MALDIVES · ASIA</p><h3>Tropical Paradise</h3><span>Discover More ↗️</span></div>
-        </article>
-    </div>
-</section>
-
-<section id="experiences" class="experiences">
-    <p class="tagline">TRAVEL YOUR WAY</p>
-    <h2 class="section-title">Choose Your <span>Experience.</span></h2>
-    <div class="experience-grid">
-        <article><h3>🏔️ Mountain Escapes</h3><p>Discover breathtaking peaks and valleys.</p></article>
-        <article><h3>🏝️ Island Life</h3><p>Relax on beautiful tropical beaches.</p></article>
-        <article><h3>🦁 Wildlife Safaris</h3><p>Explore incredible natural habitats.</p></article>
-        <article><h3>🏙️ City Adventures</h3><p>Experience culture, food and nightlife.</p></article>
-        <article><h3>🏜️ Desert Journeys</h3><p>Discover magical desert landscapes.</p></article>
-        <article><h3>🚢 Ocean Cruises</h3><p>Travel across beautiful blue waters.</p></article>
-    </div>
-</section>
-
-<section id="packages" class="packages">
-    <p class="tagline">MAKE IT UNFORGETTABLE</p>
-    <h2 class="section-title">Travel <span>Packages.</span></h2>
-    <div class="package-grid">
-        <article><h3>Asia Discovery</h3><p>Japan · Thailand · Singapore</p><h2>Explore Asia</h2><a href="#booking">Enquire Now ↗️</a></article>
-        <article><h3>European Escape</h3><p>France · Italy · Switzerland</p><h2>Explore Europe</h2><a href="#booking">Enquire Now ↗️</a></article>
-        <article><h3>Island Paradise</h3><p>Maldives · Bali · Seychelles</p><h2>Explore Islands</h2><a href="#booking">Enquire Now ↗️</a></article>
-    </div>
-</section>
-<!-- WORLD EXPLORER -->
-<section class="world-explorer" id="world">
-    <p class="tagline">ONE PLANET · ENDLESS POSSIBILITIES</p>
-    <h2 class="section-title">Explore The <span>Entire World.</span></h2>
-
-    <div class="world-map">
-        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1600"
-             alt="World map and travel exploration">
-
-        <div class="map-text">
-            <h3>195+ Countries</h3>
-            <p>One world. Thousands of adventures.</p>
-            <a href="#continents">Explore Continents ↗️</a>
-        </div>
-    </div>
-
-    <div class="world-stats">
-        <div><h3>7</h3><p>Continents</p></div>
-        <div><h3>195+</h3><p>Countries</p></div>
-        <div><h3>1000+</h3><p>Experiences</p></div>
-        <div><h3>∞</h3><p>Memories</p></div>
-    </div>
-</section>
-
-<!-- SEVEN WONDERS -->
-<section class="wonders" id="wonders">
-    <p class="tagline">THE WORLD'S ICONIC LANDMARKS</p>
-    <h2 class="section-title">Seven Wonders <span>Of The World.</span></h2>
-
-    <div class="wonder-grid">
-
-        <article class="wonder-card">
-            <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=700" alt="Taj Mahal">
-            <div><h3>Taj Mahal</h3><p>India · Asia</p></div>
-        </article>
-        <!-- WORLD COUNTRY GUIDE -->
-<section class="country-guide" id="countries">
-    <p class="tagline">YOUR NEXT DESTINATION</p>
-    <h2 class="section-title">Discover <span>Beautiful Countries.</span></h2>
-    <p class="country-intro">Explore different cultures, landscapes and unforgettable destinations.</p>
-
-    <div class="country-grid">
-
-        <article class="country-card">
-            <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=700" alt="India">
-            <div class="country-info">
-                <h3>🇮🇳 India</h3>
-                <p>Temples, traditions and incredible culture.</p>
-                <span>ASIA</span>
-            </div>
-        </article>
-
-        <article class="country-card">
-            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=700" alt="Japan">
-            <div class="country-info">
-                <h3>🇯🇵 Japan</h3>
-                <p>Cherry blossoms and modern cities.</p>
-                <span>ASIA</span>
-            </div>
-        </article>
-
-        <article class="country-card">
-            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=700" alt="France">
-            <div class="country-info">
-                <h3>🇫🇷 France</h3>
-                <p>Romantic streets and iconic landmarks.</p>
-                <span>EUROPE</span>
-            </div>
-        </article>
-
-        <article class="country-card">
-            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=700" alt="Italy">
-            <div class="country-info">
-                <h3>🇮🇹 Italy</h3>
-                <p>Art, architecture and beautiful coastlines.</p>
-                <span>EUROPE</span>
-            </div>
-        </article>
-
-        <article class="country-card">
-            <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=700" alt="Switzerland">
-            <div class="country-info">
-                <h3>🇨🇭 Switzerland</h3>
-                <p>Snowy mountains and peaceful lakes.</p>
-                <span>EUROPE</span>
-            </div>
-        </article>
-
-        <article class="country-card">
-            <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=700" alt="Australia">
-            <div class="country-info">
-                <h3>🇦🇺 Australia</h3>
-                <p>Wildlife, beaches and ocean adventures.</p>
-                <span>OCEANIA</span>
-            </div>
-        </article>
-
-        <article class="country-card">
-            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=700" alt="USA">
-            <div class="country-info">
-                <h3>🇺🇸 USA</h3>
-                <p>Famous cities and amazing landscapes.</p>
-                <span>NORTH AMERICA</span>
-            </div>
-        </article>
-
-        <article class="country-card">
-            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=700" alt="Kenya">
-            <div class="country-info">
-                <h3>🇰🇪 Kenya</h3>
-                <p>Safari adventures and natural beauty.</p>
-                <span>AFRICA</span>
-            </div>
-        </article>
-
-    </div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">DISCOVER · EXPLORE · ENJOY</p>
+        <h1>Your next journey<br><em>starts here.</em></h1>
+        <p>Find beautiful places, unforgettable experiences, and trips made for you.</p>
+        <a class="primary-btn" href="#destinations">Explore destinations <span>→</span></a>
+      </div>
+      <div class="hero-note"><strong>Make memories.</strong><br>Not just reservations.</div>
     </section>
-<section class="quote">
-    <p>✦ THE ART OF TRAVEL</p>
-    <h2>"Collect Moments,<br>Not Just Destinations."</h2>
-</section>
 
-<section class="booking" id="booking">
-    <p class="tagline">START YOUR NEXT ADVENTURE</p>
-    <h2 class="section-title">Let's Plan Your <span>Journey.</span></h2>
-    <form action="mailto:travel@example.com" method="post" enctype="text/plain">
-        <input type="text" name="name" placeholder="Your Full Name" required>
-        <input type="email" name="email" placeholder="Your Email" required>
-        <input type="text" name="destination" placeholder="Dream Destination" required>
-        <input type="date" name="date" required>
-        <textarea name="message" placeholder="Tell us about your dream trip"></textarea>
-        <button type="submit">Send Travel Enquiry ↗️</button>
-    </form>
-</section>
+    <section class="section intro" id="about">
+      <div><p class="eyebrow">WELCOME TO TRAVELGO</p><h2>Travel more.<br><em>Worry less.</em></h2></div>
+      <p>TravelGo is a student-designed travel and tourism website that helps visitors discover destinations, compare sample holiday packages, and send a trip enquiry in one simple place.</p>
+    </section>
 
-<footer id="contact">
-    <h2>GLOBE<span>TREK.</span></h2>
-    <p>Explore More. Discover More. Live More.</p>
-    <p>Worldwide Travel & Tourism Project</p>
-    <p>© 2026 GLOBETREK. All Rights Reserved.</p>
-</footer>
+    <section class="section destinations" id="destinations">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR PLACE</p><h2>Popular destinations</h2></div>
+        <div class="filters" aria-label="Filter destinations">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="beach">Beaches</button>
+          <button class="filter" data-filter="mountain">Mountains</button>
+          <button class="filter" data-filter="city">Cities</button>
+        </div>
+      </div>
+      <div class="destination-grid" id="destinationGrid">
+        <article class="destination-card" data-category="beach"><img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=85" alt="Tropical beach"><div class="card-info"><span>INDIA · BEACH</span><h3>Goa</h3><p>Sunsets, beaches and coastal culture.</p></div></article>
+        <article class="destination-card" data-category="mountain"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=900&q=85" alt="Himalayan mountain landscape"><div class="card-info"><span>INDIA · MOUNTAIN</span><h3>Manali</h3><p>Mountain air and scenic adventures.</p></div></article>
+        <article class="destination-card" data-category="city"><img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=85" alt="Taj Mahal in Agra"><div class="card-info"><span>INDIA · HERITAGE</span><h3>Agra</h3><p>History, architecture and wonder.</p></div></article>
+        <article class="destination-card" data-category="beach"><img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=900&q=85" alt="Maldives turquoise water"><div class="card-info"><span>MALDIVES · ISLAND</span><h3>Maldives</h3><p>Clear water and peaceful island stays.</p></div></article>
+        <article class="destination-card" data-category="mountain"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=85" alt="Snowy mountain peaks"><div class="card-info"><span>SWITZERLAND · MOUNTAIN</span><h3>Swiss Alps</h3><p>Alpine villages and breathtaking views.</p></div></article>
+        <article class="destination-card" data-category="city"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=85" alt="New York city skyline"><div class="card-info"><span>USA · CITY</span><h3>New York</h3><p>Iconic sights and vibrant city life.</p></div></article>
+      </div>
+    </section>
 
+    <section class="package-section" id="packages">
+      <div class="section section-heading"><div><p class="eyebrow">TRAVEL YOUR WAY</p><h2>Featured packages</h2></div><p class="muted">Sample prices for the academic project demonstration.</p></div>
+      <div class="section package-grid">
+        <article class="package-card"><div class="package-top">WEEKEND ESCAPE</div><h3>Goa Getaway</h3><p>3 days · 2 nights</p><strong>₹7,999 <small>/ person</small></strong><a href="#booking" class="text-link" data-package="Goa Getaway">Enquire now →</a></article>
+        <article class="package-card featured"><div class="package-top">ADVENTURE PICK</div><h3>Manali Explorer</h3><p>5 days · 4 nights</p><strong>₹14,999 <small>/ person</small></strong><a href="#booking" class="text-link" data-package="Manali Explorer">Enquire now →</a></article>
+        <article class="package-card"><div class="package-top">CULTURE & HISTORY</div><h3>Golden Triangle</h3><p>4 days · 3 nights</p><strong>₹11,499 <small>/ person</small></strong><a href="#booking" class="text-link" data-package="Golden Triangle">Enquire now →</a></article>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+      <div class="booking-copy"><p class="eyebrow">LET'S PLAN IT</p><h2>Where will<br>you go next?</h2><p>Send us your trip details. This demo form validates your information in the browser; it does not make a real reservation.</p></div>
+      <form id="bookingForm" class="booking-form">
+        <label>Full name<input type="text" id="name" placeholder="Your name" required></label>
+        <label>Email address<input type="email" id="email" placeholder="you@example.com" required></label>
+        <label>Destination<select id="destination" required><option value="">Choose a destination</option><option>Goa</option><option>Manali</option><option>Agra</option><option>Maldives</option><option>Swiss Alps</option><option>New York</option></select></label>
+        <label>Travel date<input type="date" id="date" required></label>
+        <label class="full">Message<textarea id="message" rows="3" placeholder="Tell us about your trip..."></textarea></label>
+        <button class="primary-btn" type="submit">Send enquiry <span>→</span></button>
+        <p id="formMessage" class="form-message" role="status"></p>
+      </form>
+    </section>
+
+    <section class="section team-section">
+      <p class="eyebrow">OUR PROJECT TEAM</p><h2>Made by a team of ten</h2>
+      <p class="muted">Replace the sample names and roll numbers with your actual team details.</p>
+      <div class="team-grid">
+        <div>01 <strong>Member 1</strong><span>Roll No: __________</span></div><div>02 <strong>Member 2</strong><span>Roll No: __________</span></div>
+        <div>03 <strong>Member 3</strong><span>Roll No: __________</span></div><div>04 <strong>Member 4</strong><span>Roll No: __________</span></div>
+        <div>05 <strong>Member 5</strong><span>Roll No: __________</span></div><div>06 <strong>Member 6</strong><span>Roll No: __________</span></div>
+        <div>07 <strong>Member 7</strong><span>Roll No: __________</span></div><div>08 <strong>Member 8</strong><span>Roll No: __________</span></div>
+        <div>09 <strong>Member 9</strong><span>Roll No: __________</span></div><div>10 <strong>Member 10</strong><span>Roll No: __________</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact"><div class="footer-brand"><a class="brand" href="#home"><span>✈</span> TravelGo</a><p>Explore the world, one journey at a time.</p></div><div><strong>Quick links</strong><a href="#destinations">Destinations</a><a href="#packages">Packages</a><a href="#booking">Booking enquiry</a></div><div><strong>Contact</strong><a href="mailto:hello@travelgo.example">hello@travelgo.example</a><span>Student project demonstration</span></div><p class="copyright">© 2026 TravelGo · Educational project</p></footer>
+  <script src="script.js"></script>
 </body>
 </html>
